@@ -12,7 +12,7 @@ function App() {
 
   return (
     <UserContextProvider>
-      <h1> react pado</h1>
+      <h1> Mini Context React Api</h1>
       <Login/>
       <Profile/>
     </UserContextProvider>
